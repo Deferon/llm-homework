@@ -1,0 +1,1119 @@
+{
+  "strategy": "medium",
+  "seconds": 127.3290753000183,
+  "prompt": "Solve the problem and provide the answer in the correct format.",
+  "budget": 915,
+  "candidates": [
+    "Predict(StringSignature(problem -> answer\n    instructions='Solve the problem and provide the answer in the correct format.'\n    problem = Field(annotation=str required=True json_schema_extra={'__dspy_field_type': 'input', 'IS_TYPE_UNDEFINED': True, 'prefix': 'Problem:', 'desc': '${problem}'})\n    answer = Field(annotation=str required=True json_schema_extra={'__dspy_field_type': 'output', 'IS_TYPE_UNDEFINED': True, 'prefix': 'Answer:', 'desc': '${answer}'})\n))"
+  ],
+  "train": {
+    "correct": 0,
+    "n": 45,
+    "rows": [
+      {
+        "id": 0,
+        "answer": "100",
+        "target": 242,
+        "ok": 0
+      },
+      {
+        "id": 1,
+        "answer": "123",
+        "target": 227,
+        "ok": 0
+      },
+      {
+        "id": 2,
+        "answer": "100",
+        "target": 244,
+        "ok": 0
+      },
+      {
+        "id": 3,
+        "answer": "1",
+        "target": 738,
+        "ok": 0
+      },
+      {
+        "id": 4,
+        "answer": "1",
+        "target": 220,
+        "ok": 0
+      },
+      {
+        "id": 5,
+        "answer": "100",
+        "target": 228,
+        "ok": 0
+      },
+      {
+        "id": 6,
+        "answer": "100",
+        "target": 841,
+        "ok": 0
+      },
+      {
+        "id": 7,
+        "answer": "100",
+        "target": 73,
+        "ok": 0
+      },
+      {
+        "id": 8,
+        "answer": "100",
+        "target": 51,
+        "ok": 0
+      },
+      {
+        "id": 9,
+        "answer": "120",
+        "target": 928,
+        "ok": 0
+      },
+      {
+        "id": 10,
+        "answer": "145",
+        "target": 247,
+        "ok": 0
+      },
+      {
+        "id": 11,
+        "answer": "130",
+        "target": 104,
+        "ok": 0
+      },
+      {
+        "id": 12,
+        "answer": "120",
+        "target": 751,
+        "ok": 0
+      },
+      {
+        "id": 13,
+        "answer": "12",
+        "target": 33,
+        "ok": 0
+      },
+      {
+        "id": 14,
+        "answer": "100",
+        "target": 756,
+        "ok": 0
+      },
+      {
+        "id": 15,
+        "answer": "199",
+        "target": 125,
+        "ok": 0
+      },
+      {
+        "id": 16,
+        "answer": "19",
+        "target": 125,
+        "ok": 0
+      },
+      {
+        "id": 17,
+        "answer": "120",
+        "target": 33,
+        "ok": 0
+      },
+      {
+        "id": 18,
+        "answer": "12",
+        "target": 881,
+        "ok": 0
+      },
+      {
+        "id": 19,
+        "answer": "120",
+        "target": 125,
+        "ok": 0
+      },
+      {
+        "id": 20,
+        "answer": "121",
+        "target": 21,
+        "ok": 0
+      },
+      {
+        "id": 21,
+        "answer": "100",
+        "target": 81,
+        "ok": 0
+      },
+      {
+        "id": 22,
+        "answer": "100",
+        "target": 112,
+        "ok": 0
+      },
+      {
+        "id": 23,
+        "answer": "1",
+        "target": 321,
+        "ok": 0
+      },
+      {
+        "id": 24,
+        "answer": "100",
+        "target": 540,
+        "ok": 0
+      },
+      {
+        "id": 25,
+        "answer": "10",
+        "target": 45,
+        "ok": 0
+      },
+      {
+        "id": 26,
+        "answer": "199",
+        "target": 127,
+        "ok": 0
+      },
+      {
+        "id": 27,
+        "answer": "1",
+        "target": 585,
+        "ok": 0
+      },
+      {
+        "id": 28,
+        "answer": "180",
+        "target": 550,
+        "ok": 0
+      },
+      {
+        "id": 29,
+        "answer": "100",
+        "target": 719,
+        "ok": 0
+      },
+      {
+        "id": 30,
+        "answer": "121",
+        "target": 150,
+        "ok": 0
+      },
+      {
+        "id": 31,
+        "answer": "100",
+        "target": 273,
+        "ok": 0
+      },
+      {
+        "id": 32,
+        "answer": "100",
+        "target": 25,
+        "ok": 0
+      },
+      {
+        "id": 33,
+        "answer": "100",
+        "target": 236,
+        "ok": 0
+      },
+      {
+        "id": 34,
+        "answer": "120",
+        "target": 247,
+        "ok": 0
+      },
+      {
+        "id": 35,
+        "answer": "100",
+        "target": 601,
+        "ok": 0
+      },
+      {
+        "id": 36,
+        "answer": "12",
+        "target": 392,
+        "ok": 0
+      },
+      {
+        "id": 37,
+        "answer": "120",
+        "target": 315,
+        "ok": 0
+      },
+      {
+        "id": 38,
+        "answer": "100",
+        "target": 154,
+        "ok": 0
+      },
+      {
+        "id": 39,
+        "answer": "120",
+        "target": 140,
+        "ok": 0
+      },
+      {
+        "id": 40,
+        "answer": "100",
+        "target": 944,
+        "ok": 0
+      },
+      {
+        "id": 41,
+        "answer": "120",
+        "target": 80,
+        "ok": 0
+      },
+      {
+        "id": 42,
+        "answer": "120",
+        "target": 902,
+        "ok": 0
+      },
+      {
+        "id": 43,
+        "answer": "100",
+        "target": 33,
+        "ok": 0
+      },
+      {
+        "id": 44,
+        "answer": "199",
+        "target": 721,
+        "ok": 0
+      }
+    ]
+  },
+  "validation": {
+    "correct": 0,
+    "n": 45,
+    "rows": [
+      {
+        "id": 45,
+        "answer": "1",
+        "target": 385,
+        "ok": 0
+      },
+      {
+        "id": 46,
+        "answer": "100",
+        "target": 72,
+        "ok": 0
+      },
+      {
+        "id": 47,
+        "answer": "120",
+        "target": 144,
+        "ok": 0
+      },
+      {
+        "id": 48,
+        "answer": "100",
+        "target": 699,
+        "ok": 0
+      },
+      {
+        "id": 49,
+        "answer": "100",
+        "target": 116,
+        "ok": 0
+      },
+      {
+        "id": 50,
+        "answer": "100",
+        "target": 35,
+        "ok": 0
+      },
+      {
+        "id": 51,
+        "answer": "100",
+        "target": 245,
+        "ok": 0
+      },
+      {
+        "id": 52,
+        "answer": "100",
+        "target": 4,
+        "ok": 0
+      },
+      {
+        "id": 53,
+        "answer": "100",
+        "target": 55,
+        "ok": 0
+      },
+      {
+        "id": 54,
+        "answer": "1",
+        "target": 80,
+        "ok": 0
+      },
+      {
+        "id": 55,
+        "answer": "100",
+        "target": 191,
+        "ok": 0
+      },
+      {
+        "id": 56,
+        "answer": "120",
+        "target": 608,
+        "ok": 0
+      },
+      {
+        "id": 57,
+        "answer": "120",
+        "target": 378,
+        "ok": 0
+      },
+      {
+        "id": 58,
+        "answer": "1",
+        "target": 24,
+        "ok": 0
+      },
+      {
+        "id": 59,
+        "answer": "12",
+        "target": 106,
+        "ok": 0
+      },
+      {
+        "id": 60,
+        "answer": "100",
+        "target": 116,
+        "ok": 0
+      },
+      {
+        "id": 61,
+        "answer": "100",
+        "target": 188,
+        "ok": 0
+      },
+      {
+        "id": 62,
+        "answer": "100",
+        "target": 23,
+        "ok": 0
+      },
+      {
+        "id": 63,
+        "answer": "100",
+        "target": 211,
+        "ok": 0
+      },
+      {
+        "id": 64,
+        "answer": "100",
+        "target": 294,
+        "ok": 0
+      },
+      {
+        "id": 65,
+        "answer": "134",
+        "target": 204,
+        "ok": 0
+      },
+      {
+        "id": 66,
+        "answer": "100",
+        "target": 49,
+        "ok": 0
+      },
+      {
+        "id": 67,
+        "answer": "1",
+        "target": 834,
+        "ok": 0
+      },
+      {
+        "id": 68,
+        "answer": "199",
+        "target": 197,
+        "ok": 0
+      },
+      {
+        "id": 69,
+        "answer": "13",
+        "target": 12,
+        "ok": 0
+      },
+      {
+        "id": 70,
+        "answer": "100",
+        "target": 23,
+        "ok": 0
+      },
+      {
+        "id": 71,
+        "answer": "100",
+        "target": 809,
+        "ok": 0
+      },
+      {
+        "id": 72,
+        "answer": "100",
+        "target": 235,
+        "ok": 0
+      },
+      {
+        "id": 73,
+        "answer": "12",
+        "target": 289,
+        "ok": 0
+      },
+      {
+        "id": 74,
+        "answer": "120",
+        "target": 468,
+        "ok": 0
+      },
+      {
+        "id": 75,
+        "answer": "10",
+        "target": 349,
+        "ok": 0
+      },
+      {
+        "id": 76,
+        "answer": "100",
+        "target": 180,
+        "ok": 0
+      },
+      {
+        "id": 77,
+        "answer": "10",
+        "target": 110,
+        "ok": 0
+      },
+      {
+        "id": 78,
+        "answer": "108",
+        "target": 192,
+        "ok": 0
+      },
+      {
+        "id": 79,
+        "answer": "10",
+        "target": 480,
+        "ok": 0
+      },
+      {
+        "id": 80,
+        "answer": "100",
+        "target": 220,
+        "ok": 0
+      },
+      {
+        "id": 81,
+        "answer": "100",
+        "target": 113,
+        "ok": 0
+      },
+      {
+        "id": 82,
+        "answer": "100",
+        "target": 607,
+        "ok": 0
+      },
+      {
+        "id": 83,
+        "answer": "1",
+        "target": 363,
+        "ok": 0
+      },
+      {
+        "id": 84,
+        "answer": "180",
+        "target": 371,
+        "ok": 0
+      },
+      {
+        "id": 85,
+        "answer": "100",
+        "target": 104,
+        "ok": 0
+      },
+      {
+        "id": 86,
+        "answer": "100",
+        "target": 75,
+        "ok": 0
+      },
+      {
+        "id": 87,
+        "answer": "120",
+        "target": 459,
+        "ok": 0
+      },
+      {
+        "id": 88,
+        "answer": "100",
+        "target": 250,
+        "ok": 0
+      },
+      {
+        "id": 89,
+        "answer": "100",
+        "target": 167,
+        "ok": 0
+      }
+    ]
+  },
+  "test": {
+    "correct": 0,
+    "n": 30,
+    "rows": [
+      {
+        "id": 90,
+        "answer": "14",
+        "target": 70,
+        "ok": 0
+      },
+      {
+        "id": 91,
+        "answer": "160",
+        "target": 588,
+        "ok": 0
+      },
+      {
+        "id": 92,
+        "answer": "120",
+        "target": 16,
+        "ok": 0
+      },
+      {
+        "id": 93,
+        "answer": "100",
+        "target": 117,
+        "ok": 0
+      },
+      {
+        "id": 94,
+        "answer": "14",
+        "target": 279,
+        "ok": 0
+      },
+      {
+        "id": 95,
+        "answer": "199",
+        "target": 504,
+        "ok": 0
+      },
+      {
+        "id": 96,
+        "answer": "120",
+        "target": 821,
+        "ok": 0
+      },
+      {
+        "id": 97,
+        "answer": "100",
+        "target": 77,
+        "ok": 0
+      },
+      {
+        "id": 98,
+        "answer": "125",
+        "target": 62,
+        "ok": 0
+      },
+      {
+        "id": 99,
+        "answer": "120",
+        "target": 81,
+        "ok": 0
+      },
+      {
+        "id": 100,
+        "answer": "148",
+        "target": 259,
+        "ok": 0
+      },
+      {
+        "id": 101,
+        "answer": "100",
+        "target": 510,
+        "ok": 0
+      },
+      {
+        "id": 102,
+        "answer": "100",
+        "target": 204,
+        "ok": 0
+      },
+      {
+        "id": 103,
+        "answer": "100",
+        "target": 60,
+        "ok": 0
+      },
+      {
+        "id": 104,
+        "answer": "123",
+        "target": 735,
+        "ok": 0
+      },
+      {
+        "id": 105,
+        "answer": "100",
+        "target": 468,
+        "ok": 0
+      },
+      {
+        "id": 106,
+        "answer": "10",
+        "target": 49,
+        "ok": 0
+      },
+      {
+        "id": 107,
+        "answer": "120",
+        "target": 82,
+        "ok": 0
+      },
+      {
+        "id": 108,
+        "answer": "1",
+        "target": 106,
+        "ok": 0
+      },
+      {
+        "id": 109,
+        "answer": "180",
+        "target": 336,
+        "ok": 0
+      },
+      {
+        "id": 110,
+        "answer": "108",
+        "target": 293,
+        "ok": 0
+      },
+      {
+        "id": 111,
+        "answer": "12",
+        "target": 237,
+        "ok": 0
+      },
+      {
+        "id": 112,
+        "answer": "100",
+        "target": 610,
+        "ok": 0
+      },
+      {
+        "id": 113,
+        "answer": "100",
+        "target": 149,
+        "ok": 0
+      },
+      {
+        "id": 114,
+        "answer": "120",
+        "target": 907,
+        "ok": 0
+      },
+      {
+        "id": 115,
+        "answer": "120",
+        "target": 113,
+        "ok": 0
+      },
+      {
+        "id": 116,
+        "answer": "139",
+        "target": 19,
+        "ok": 0
+      },
+      {
+        "id": 117,
+        "answer": "110",
+        "target": 248,
+        "ok": 0
+      },
+      {
+        "id": 118,
+        "answer": "100",
+        "target": 104,
+        "ok": 0
+      },
+      {
+        "id": 119,
+        "answer": "100",
+        "target": 240,
+        "ok": 0
+      }
+    ]
+  },
+  "repeat": {
+    "correct": 0,
+    "n": 30,
+    "rows": [
+      {
+        "id": 90,
+        "answer": "14",
+        "target": 70,
+        "ok": 0
+      },
+      {
+        "id": 91,
+        "answer": "160",
+        "target": 588,
+        "ok": 0
+      },
+      {
+        "id": 92,
+        "answer": "120",
+        "target": 16,
+        "ok": 0
+      },
+      {
+        "id": 93,
+        "answer": "100",
+        "target": 117,
+        "ok": 0
+      },
+      {
+        "id": 94,
+        "answer": "14",
+        "target": 279,
+        "ok": 0
+      },
+      {
+        "id": 95,
+        "answer": "199",
+        "target": 504,
+        "ok": 0
+      },
+      {
+        "id": 96,
+        "answer": "120",
+        "target": 821,
+        "ok": 0
+      },
+      {
+        "id": 97,
+        "answer": "100",
+        "target": 77,
+        "ok": 0
+      },
+      {
+        "id": 98,
+        "answer": "125",
+        "target": 62,
+        "ok": 0
+      },
+      {
+        "id": 99,
+        "answer": "120",
+        "target": 81,
+        "ok": 0
+      },
+      {
+        "id": 100,
+        "answer": "148",
+        "target": 259,
+        "ok": 0
+      },
+      {
+        "id": 101,
+        "answer": "100",
+        "target": 510,
+        "ok": 0
+      },
+      {
+        "id": 102,
+        "answer": "100",
+        "target": 204,
+        "ok": 0
+      },
+      {
+        "id": 103,
+        "answer": "100",
+        "target": 60,
+        "ok": 0
+      },
+      {
+        "id": 104,
+        "answer": "123",
+        "target": 735,
+        "ok": 0
+      },
+      {
+        "id": 105,
+        "answer": "100",
+        "target": 468,
+        "ok": 0
+      },
+      {
+        "id": 106,
+        "answer": "10",
+        "target": 49,
+        "ok": 0
+      },
+      {
+        "id": 107,
+        "answer": "120",
+        "target": 82,
+        "ok": 0
+      },
+      {
+        "id": 108,
+        "answer": "1",
+        "target": 106,
+        "ok": 0
+      },
+      {
+        "id": 109,
+        "answer": "180",
+        "target": 336,
+        "ok": 0
+      },
+      {
+        "id": 110,
+        "answer": "108",
+        "target": 293,
+        "ok": 0
+      },
+      {
+        "id": 111,
+        "answer": "120",
+        "target": 237,
+        "ok": 0
+      },
+      {
+        "id": 112,
+        "answer": "100",
+        "target": 610,
+        "ok": 0
+      },
+      {
+        "id": 113,
+        "answer": "10",
+        "target": 149,
+        "ok": 0
+      },
+      {
+        "id": 114,
+        "answer": "120",
+        "target": 907,
+        "ok": 0
+      },
+      {
+        "id": 115,
+        "answer": "120",
+        "target": 113,
+        "ok": 0
+      },
+      {
+        "id": 116,
+        "answer": "139",
+        "target": 19,
+        "ok": 0
+      },
+      {
+        "id": 117,
+        "answer": "100",
+        "target": 248,
+        "ok": 0
+      },
+      {
+        "id": 118,
+        "answer": "100",
+        "target": 104,
+        "ok": 0
+      },
+      {
+        "id": 119,
+        "answer": "100",
+        "target": 240,
+        "ok": 0
+      }
+    ]
+  },
+  "baseline": {
+    "correct": 0,
+    "n": 30,
+    "rows": [
+      {
+        "id": 90,
+        "answer": "14",
+        "target": 70,
+        "ok": 0
+      },
+      {
+        "id": 91,
+        "answer": "160",
+        "target": 588,
+        "ok": 0
+      },
+      {
+        "id": 92,
+        "answer": "120",
+        "target": 16,
+        "ok": 0
+      },
+      {
+        "id": 93,
+        "answer": "100",
+        "target": 117,
+        "ok": 0
+      },
+      {
+        "id": 94,
+        "answer": "14",
+        "target": 279,
+        "ok": 0
+      },
+      {
+        "id": 95,
+        "answer": "199",
+        "target": 504,
+        "ok": 0
+      },
+      {
+        "id": 96,
+        "answer": "120",
+        "target": 821,
+        "ok": 0
+      },
+      {
+        "id": 97,
+        "answer": "100",
+        "target": 77,
+        "ok": 0
+      },
+      {
+        "id": 98,
+        "answer": "125",
+        "target": 62,
+        "ok": 0
+      },
+      {
+        "id": 99,
+        "answer": "120",
+        "target": 81,
+        "ok": 0
+      },
+      {
+        "id": 100,
+        "answer": "148",
+        "target": 259,
+        "ok": 0
+      },
+      {
+        "id": 101,
+        "answer": "100",
+        "target": 510,
+        "ok": 0
+      },
+      {
+        "id": 102,
+        "answer": "100",
+        "target": 204,
+        "ok": 0
+      },
+      {
+        "id": 103,
+        "answer": "100",
+        "target": 60,
+        "ok": 0
+      },
+      {
+        "id": 104,
+        "answer": "123",
+        "target": 735,
+        "ok": 0
+      },
+      {
+        "id": 105,
+        "answer": "100",
+        "target": 468,
+        "ok": 0
+      },
+      {
+        "id": 106,
+        "answer": "10",
+        "target": 49,
+        "ok": 0
+      },
+      {
+        "id": 107,
+        "answer": "120",
+        "target": 82,
+        "ok": 0
+      },
+      {
+        "id": 108,
+        "answer": "1",
+        "target": 106,
+        "ok": 0
+      },
+      {
+        "id": 109,
+        "answer": "180",
+        "target": 336,
+        "ok": 0
+      },
+      {
+        "id": 110,
+        "answer": "108",
+        "target": 293,
+        "ok": 0
+      },
+      {
+        "id": 111,
+        "answer": "120",
+        "target": 237,
+        "ok": 0
+      },
+      {
+        "id": 112,
+        "answer": "100",
+        "target": 610,
+        "ok": 0
+      },
+      {
+        "id": 113,
+        "answer": "10",
+        "target": 149,
+        "ok": 0
+      },
+      {
+        "id": 114,
+        "answer": "120",
+        "target": 907,
+        "ok": 0
+      },
+      {
+        "id": 115,
+        "answer": "120",
+        "target": 113,
+        "ok": 0
+      },
+      {
+        "id": 116,
+        "answer": "139",
+        "target": 19,
+        "ok": 0
+      },
+      {
+        "id": 117,
+        "answer": "100",
+        "target": 248,
+        "ok": 0
+      },
+      {
+        "id": 118,
+        "answer": "100",
+        "target": 104,
+        "ok": 0
+      },
+      {
+        "id": 119,
+        "answer": "100",
+        "target": 240,
+        "ok": 0
+      }
+    ]
+  }
+}

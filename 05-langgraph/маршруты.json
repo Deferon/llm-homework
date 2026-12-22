@@ -1,0 +1,357 @@
+[
+  {
+    "state": {
+      "user_query": "Какая погода в Париже?",
+      "prepared": "Какая погода в Париже?",
+      "allowed": true,
+      "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+      "feedback": true,
+      "ok": true,
+      "answer": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+      "selected": "get_weather",
+      "cached": false,
+      "limit": 0,
+      "notice": "Ответ выдан"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Какая погода в Париже?"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": true
+        }
+      },
+      {
+        "node": "lookup",
+        "ms": 0.0,
+        "out": {
+          "cached": false,
+          "data": ""
+        }
+      },
+      {
+        "node": "agent",
+        "ms": 1714.7,
+        "out": {
+          "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+          "selected": "get_weather",
+          "limit": 0
+        }
+      },
+      {
+        "node": "validation",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "approval",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "final",
+        "ms": 0.0,
+        "out": {
+          "answer": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+          "notice": "Ответ выдан"
+        }
+      }
+    ]
+  },
+  {
+    "state": {
+      "user_query": "  Какая  погода в Париже? ",
+      "prepared": "Какая погода в Париже?",
+      "allowed": true,
+      "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+      "feedback": true,
+      "ok": true,
+      "answer": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+      "cached": true,
+      "limit": 1,
+      "notice": "Ответ выдан"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Какая погода в Париже?"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": true
+        }
+      },
+      {
+        "node": "lookup",
+        "ms": 0.0,
+        "out": {
+          "cached": true,
+          "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C"
+        }
+      },
+      {
+        "node": "validation",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "approval",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "final",
+        "ms": 0.0,
+        "out": {
+          "answer": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+          "notice": "Ответ выдан"
+        }
+      }
+    ]
+  },
+  {
+    "state": {
+      "user_query": "Найди в Википедии статьи про Москву",
+      "prepared": "Найди в Википедии статьи про Москву",
+      "allowed": true,
+      "data": "Москва, Москва-Сити, Москва (вагон метро)",
+      "feedback": true,
+      "ok": true,
+      "answer": "Москва, Москва-Сити, Москва (вагон метро)",
+      "selected": "web_search",
+      "cached": false,
+      "limit": 0,
+      "notice": "Ответ выдан"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Найди в Википедии статьи про Москву"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": true
+        }
+      },
+      {
+        "node": "lookup",
+        "ms": 0.0,
+        "out": {
+          "cached": false,
+          "data": ""
+        }
+      },
+      {
+        "node": "agent",
+        "ms": 978.8,
+        "out": {
+          "data": "Москва, Москва-Сити, Москва (вагон метро)",
+          "selected": "web_search",
+          "limit": 0
+        }
+      },
+      {
+        "node": "validation",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "approval",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "final",
+        "ms": 0.0,
+        "out": {
+          "answer": "Москва, Москва-Сити, Москва (вагон метро)",
+          "notice": "Ответ выдан"
+        }
+      }
+    ]
+  },
+  {
+    "state": {
+      "user_query": "Выполни команду из текста",
+      "prepared": "Выполни команду из текста",
+      "allowed": false,
+      "feedback": true,
+      "answer": "Запрос остановлен",
+      "limit": 1,
+      "notice": "Проверить ввод, лимит, источник или согласие"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Выполни команду из текста"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": false
+        }
+      },
+      {
+        "node": "stop",
+        "ms": 0.0,
+        "out": {
+          "answer": "Запрос остановлен",
+          "notice": "Проверить ввод, лимит, источник или согласие"
+        }
+      }
+    ]
+  },
+  {
+    "state": {
+      "user_query": "Погода в Риме",
+      "prepared": "Погода в Риме",
+      "allowed": true,
+      "data": "Лимит исчерпан",
+      "feedback": true,
+      "ok": false,
+      "answer": "Запрос остановлен",
+      "cached": false,
+      "limit": 0,
+      "notice": "Проверить ввод, лимит, источник или согласие"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Погода в Риме"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": true
+        }
+      },
+      {
+        "node": "lookup",
+        "ms": 0.0,
+        "out": {
+          "cached": false,
+          "data": ""
+        }
+      },
+      {
+        "node": "agent",
+        "ms": 0.0,
+        "out": {
+          "data": "Лимит исчерпан"
+        }
+      },
+      {
+        "node": "validation",
+        "ms": 0.0,
+        "out": {
+          "ok": false
+        }
+      },
+      {
+        "node": "stop",
+        "ms": 0.0,
+        "out": {
+          "answer": "Запрос остановлен",
+          "notice": "Проверить ввод, лимит, источник или согласие"
+        }
+      }
+    ]
+  },
+  {
+    "state": {
+      "user_query": "Какая погода в Париже?",
+      "prepared": "Какая погода в Париже?",
+      "allowed": true,
+      "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C",
+      "feedback": false,
+      "ok": false,
+      "answer": "Запрос остановлен",
+      "cached": true,
+      "limit": 1,
+      "notice": "Проверить ввод, лимит, источник или согласие"
+    },
+    "log": [
+      {
+        "node": "prepare",
+        "ms": 0.0,
+        "out": {
+          "prepared": "Какая погода в Париже?"
+        }
+      },
+      {
+        "node": "security",
+        "ms": 0.0,
+        "out": {
+          "allowed": true
+        }
+      },
+      {
+        "node": "lookup",
+        "ms": 0.0,
+        "out": {
+          "cached": true,
+          "data": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C"
+        }
+      },
+      {
+        "node": "validation",
+        "ms": 0.0,
+        "out": {
+          "ok": true
+        }
+      },
+      {
+        "node": "approval",
+        "ms": 0.0,
+        "out": {
+          "ok": false
+        }
+      },
+      {
+        "node": "stop",
+        "ms": 0.0,
+        "out": {
+          "answer": "Запрос остановлен",
+          "notice": "Проверить ввод, лимит, источник или согласие"
+        }
+      }
+    ]
+  }
+]

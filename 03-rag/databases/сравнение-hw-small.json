@@ -1,0 +1,242 @@
+[
+  {
+    "id": 0,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "Извините, но я не могу понять ваш запрос. Вы не предоставили информацию о названии или имени, на котором вы ищете самую низкую. Пожалуйста, уточните ваш запрос и я постараюсь помочь вам.",
+    "seconds": 0.365,
+    "length": 186,
+    "tokens": {
+      "completion_tokens": 64,
+      "prompt_tokens": 58,
+      "total_tokens": 122,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      }
+    }
+  },
+  {
+    "id": 1,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "```python\ndef square(x):\n    return x ** 2\n```",
+    "seconds": 0.247,
+    "length": 46,
+    "tokens": {
+      "completion_tokens": 16,
+      "prompt_tokens": 53,
+      "total_tokens": 69,
+      "prompt_tokens_details": {
+        "cached_tokens": 25
+      }
+    }
+  },
+  {
+    "id": 2,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "Да, такой результат может быть возможным. Важно отметить, что средняя задержка 100 мс и п95 800 мс указывают на то, что средняя задержка в целом находится в пределах нормы. Однако, это не гарантирует точного выполнения задач или достижения целей. Важно учитывать следующие факторы:\n\n1. **Технические ограни",
+    "seconds": 0.435,
+    "length": 306,
+    "tokens": {
+      "completion_tokens": 98,
+      "prompt_tokens": 77,
+      "total_tokens": 175,
+      "prompt_tokens_details": {
+        "cached_tokens": 24
+      }
+    }
+  },
+  {
+    "id": 3,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "Нет.",
+    "seconds": 0.311,
+    "length": 4,
+    "tokens": {
+      "completion_tokens": 4,
+      "prompt_tokens": 457,
+      "total_tokens": 461,
+      "prompt_tokens_details": {
+        "cached_tokens": 24
+      }
+    }
+  },
+  {
+    "id": 4,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "В самом начале каталог был красный цвет.",
+    "seconds": 0.389,
+    "length": 40,
+    "tokens": {
+      "completion_tokens": 11,
+      "prompt_tokens": 3133,
+      "total_tokens": 3144,
+      "prompt_tokens_details": {
+        "cached_tokens": 3
+      }
+    }
+  },
+  {
+    "id": 5,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "0 + 13 = 13",
+    "seconds": 0.283,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 24
+      }
+    }
+  },
+  {
+    "id": 6,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "1 + 13 = 14",
+    "seconds": 0.24,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 7,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "2 + 13 = 15",
+    "seconds": 0.242,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 8,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "3 + 13 = 16",
+    "seconds": 0.233,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 9,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "4 + 13 = 17",
+    "seconds": 0.236,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 10,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "5 + 13 = 18",
+    "seconds": 0.233,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 11,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "6 + 13 = 19",
+    "seconds": 0.232,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 12,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "7 + 13 = 20",
+    "seconds": 0.242,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 13,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "8 + 13 = 21",
+    "seconds": 0.247,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  },
+  {
+    "id": 14,
+    "model": "hw-small",
+    "service": "llama.cpp",
+    "answer": "9 + 13 = 22",
+    "seconds": 0.233,
+    "length": 11,
+    "tokens": {
+      "completion_tokens": 10,
+      "prompt_tokens": 46,
+      "total_tokens": 56,
+      "prompt_tokens_details": {
+        "cached_tokens": 31
+      }
+    }
+  }
+]

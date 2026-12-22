@@ -1,0 +1,242 @@
+[
+  {
+    "id": 0,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "Ира.",
+    "seconds": 0.51,
+    "length": 4,
+    "tokens": {
+      "prompt_tokens": 37,
+      "completion_tokens": 8,
+      "total_tokens": 45,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 1,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "```python\ndef square(x):\n    return x * x\n```",
+    "seconds": 0.499,
+    "length": 45,
+    "tokens": {
+      "prompt_tokens": 32,
+      "completion_tokens": 19,
+      "total_tokens": 51,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 2,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "- **Да**, такая ситуация возможна, если большинство запросов обрабатываются быстро (в среднем 100 мс), но некоторые редкие запросы сильно замедляют систему (до 800 мс).  \n- **p95** отражает задержку, превышаемую только 5% запросов, поэтому даже небольшое количество медленных опер",
+    "seconds": 1.651,
+    "length": 280,
+    "tokens": {
+      "prompt_tokens": 56,
+      "completion_tokens": 98,
+      "total_tokens": 154,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 3,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "Правило с числом 40:  \n**Максимальная оценка в баллах контрольная работа – 40.**",
+    "seconds": 0.885,
+    "length": 80,
+    "tokens": {
+      "prompt_tokens": 436,
+      "completion_tokens": 38,
+      "total_tokens": 474,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 4,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "В самом начале был **красный** — это указано в первой строке:  \n**\"Контрольный цвет — красный.\"**",
+    "seconds": 1.617,
+    "length": 97,
+    "tokens": {
+      "prompt_tokens": 3112,
+      "completion_tokens": 37,
+      "total_tokens": 3149,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 5,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "13",
+    "seconds": 0.454,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 6,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "14",
+    "seconds": 0.355,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 7,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "15",
+    "seconds": 0.329,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 8,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "16",
+    "seconds": 0.342,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 9,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "17",
+    "seconds": 0.356,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 10,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "18",
+    "seconds": 0.357,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 11,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "19",
+    "seconds": 0.385,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 12,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "20",
+    "seconds": 0.35,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 13,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "21",
+    "seconds": 0.327,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "id": 14,
+    "model": "ibym-agent",
+    "service": "LM Studio",
+    "answer": "22",
+    "seconds": 0.344,
+    "length": 2,
+    "tokens": {
+      "prompt_tokens": 25,
+      "completion_tokens": 7,
+      "total_tokens": 32,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  }
+]

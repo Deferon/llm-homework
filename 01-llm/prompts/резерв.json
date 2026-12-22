@@ -1,0 +1,38 @@
+[
+  [
+    "LM Studio",
+    "Верните деньги за 2 лампы. Срочно!",
+    [
+      {
+        "mode": "json_schema",
+        "result": {
+          "ticket": {
+            "category": "B",
+            "item": {
+              "name": "лампы",
+              "count": 2
+            }
+          }
+        }
+      }
+    ]
+  ],
+  [
+    "LM Studio",
+    "Отправьте 3 книги в Казань.",
+    [
+      {
+        "mode": "json_schema",
+        "result": {
+          "ticket": {
+            "category": "A",
+            "item": {
+              "name": "книга",
+              "count": 3
+            }
+          }
+        }
+      }
+    ]
+  ]
+]

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.docx binary
+*.npz binary
+*.parquet binary
+# Preserve mixed line endings in the text normalization fixture
+03-rag/databases/*/*.txt -text -diff

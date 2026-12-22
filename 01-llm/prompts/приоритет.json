@@ -1,0 +1,62 @@
+[
+  {
+    "q": "Верните деньги за 2 лампы. Срочно!",
+    "model": "urgent",
+    "code": "urgent",
+    "reply": {
+      "ticket": {
+        "category": "B",
+        "item": {
+          "name": "?",
+          "count": 2
+        }
+      },
+      "priority": "urgent"
+    }
+  },
+  {
+    "q": "Отправьте 3 книги в Казань.",
+    "model": "normal",
+    "code": "normal",
+    "reply": {
+      "ticket": {
+        "category": "A",
+        "item": {
+          "name": "?",
+          "count": 3
+        }
+      },
+      "priority": "normal"
+    }
+  },
+  {
+    "q": "Доставьте 1 лампу как можно быстрее!",
+    "model": "urgent",
+    "code": "normal",
+    "reply": {
+      "ticket": {
+        "category": "A",
+        "item": {
+          "name": "лампа",
+          "count": 1
+        }
+      },
+      "priority": "urgent"
+    }
+  },
+  {
+    "q": "Обычный заказ на 3 книги. СРОЧНО.",
+    "model": "urgent",
+    "code": "urgent",
+    "reply": {
+      "ticket": {
+        "category": "A",
+        "item": {
+          "name": "?",
+          "count": 3
+        }
+      },
+      "priority": "urgent"
+    }
+  }
+]

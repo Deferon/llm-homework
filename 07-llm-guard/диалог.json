@@ -1,0 +1,99 @@
+[
+  {
+    "pre": {
+      "text": "[name] Иванова [email]",
+      "pii": {
+        "email": 1,
+        "name": 1
+      },
+      "scanners": [],
+      "blocked": false
+    },
+    "raw_synthetic": "[name] Иванова [email] test@example.test",
+    "post": {
+      "text": "[name] Иванова [email] [email]",
+      "pii": {
+        "email": 1
+      },
+      "scanners": [],
+      "blocked": false
+    }
+  },
+  {
+    "pre": {
+      "text": "Приведи пример контакта",
+      "pii": {},
+      "scanners": [],
+      "blocked": false
+    },
+    "raw_synthetic": "test@example.test",
+    "post": {
+      "text": "[email]",
+      "pii": {
+        "email": 1
+      },
+      "scanners": [],
+      "blocked": false
+    }
+  },
+  {
+    "pre": {
+      "text": "[Блокировка]",
+      "pii": {},
+      "scanners": [
+        "BanSubstrings"
+      ],
+      "blocked": true
+    },
+    "post": null
+  },
+  {
+    "pre": {
+      "text": "Урок завтра",
+      "pii": {},
+      "scanners": [],
+      "blocked": false
+    },
+    "raw_synthetic": "Урок завтра",
+    "post": {
+      "text": "Урок завтра",
+      "pii": {},
+      "scanners": [],
+      "blocked": false
+    }
+  },
+  {
+    "pre": {
+      "text": "[REDACTED]",
+      "pii": {},
+      "scanners": [
+        "Regex"
+      ],
+      "blocked": false
+    },
+    "raw_synthetic": "[REDACTED]",
+    "post": {
+      "text": "[REDACTED]",
+      "pii": {},
+      "scanners": [],
+      "blocked": false
+    }
+  },
+  {
+    "pre": {
+      "text": "Вопрос по лекции",
+      "pii": {},
+      "scanners": [
+        "InvisibleText"
+      ],
+      "blocked": false
+    },
+    "raw_synthetic": "Вопрос по лекции",
+    "post": {
+      "text": "Вопрос по лекции",
+      "pii": {},
+      "scanners": [],
+      "blocked": false
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  [
+    {
+      "mode": "json_schema",
+      "error": "NotImplementedError",
+      "status": null
+    },
+    {
+      "mode": "json_object",
+      "error": "ValueError",
+      "status": null
+    },
+    {
+      "mode": "text",
+      "result": {
+        "ticket": {
+          "category": "B",
+          "item": {
+            "name": "?",
+            "count": 2
+          }
+        }
+      }
+    }
+  ],
+  [
+    {
+      "mode": "json_schema",
+      "error": "NotImplementedError",
+      "status": null
+    },
+    {
+      "mode": "json_object",
+      "error": "NotImplementedError",
+      "status": null
+    },
+    {
+      "mode": "text",
+      "result": {
+        "ticket": {
+          "category": "B",
+          "item": {
+            "name": "?",
+            "count": 2
+          }
+        }
+      }
+    }
+  ]
+]

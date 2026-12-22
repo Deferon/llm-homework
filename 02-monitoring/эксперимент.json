@@ -1,0 +1,82 @@
+[
+  {
+    "trace": "b82be9b8b068906517906ccfa8b7a9db",
+    "output": "вход",
+    "metrics": {
+      "exact": 1,
+      "meaning": 0
+    }
+  },
+  {
+    "trace": "6cc5f9a7bc5361bd7864dd78b82281a5",
+    "output": "Доставка",
+    "metrics": {
+      "exact": 0,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "3f5d3c5effc439a571163abac4bc3405",
+    "output": "оплата",
+    "metrics": {
+      "exact": 1,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "71f2ad4020439a4f153160288d777102",
+    "output": "вход",
+    "metrics": {
+      "exact": 1,
+      "meaning": 0
+    }
+  },
+  {
+    "trace": "22f3d1eaa5f2e3bce12c6c8fc6a911ec",
+    "output": "оплата",
+    "metrics": {
+      "exact": 1,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "d4a39ad492fe4759035ef9807eb8251b",
+    "output": "Доставка",
+    "metrics": {
+      "exact": 0,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "0236fa585ca9e639105c78cfd75afb6d",
+    "output": "оплата",
+    "metrics": {
+      "exact": 1,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "4520e38101f841c971e8743b282a8be6",
+    "output": "логин",
+    "metrics": {
+      "exact": 0,
+      "meaning": 0
+    }
+  },
+  {
+    "trace": "8ea70409983f48e04693fb5fc7bfcb5c",
+    "output": "Доставка",
+    "metrics": {
+      "exact": 0,
+      "meaning": 1
+    }
+  },
+  {
+    "trace": "09029d81e31f1b49cdc29bdb41538b5c",
+    "output": "оплата",
+    "metrics": {
+      "exact": 0,
+      "meaning": 0
+    }
+  }
+]

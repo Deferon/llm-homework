@@ -1,0 +1,542 @@
+[
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 0,
+    "answer": "We are given that:\n\n- $ 17_b $ and $",
+    "target": 70,
+    "seconds": 0.6909090999979526,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 1,
+    "answer": "We are given a triangle $ \\triangle ABC $, with points on sides",
+    "target": 588,
+    "seconds": 0.6751830999273807,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 2,
+    "answer": "We are given:\n\n- There are **9** players.\n- Each player",
+    "target": 16,
+    "seconds": 0.5697362000355497,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 3,
+    "answer": "We are given the equation:\n\n$$\n12x^2 - xy",
+    "target": 117,
+    "seconds": 0.5255618999945,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 4,
+    "answer": "We are given:\n\n- There are $8! = 403",
+    "target": 279,
+    "seconds": 0.5162129999371246,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 5,
+    "answer": "We are given:\n\n- An **isosceles trapezoid**",
+    "target": 504,
+    "seconds": 0.530451099970378,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 6,
+    "answer": "We are given twelve letters:  \n$$ A, B, C, D",
+    "target": 821,
+    "seconds": 0.5602542000124231,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 7,
+    "answer": "We are given the system of equations involving complex numbers:\n\n$$\n\\begin",
+    "target": 77,
+    "seconds": 0.537706800037995,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 8,
+    "answer": "We are given the parabola:\n\n$$\ny = x^2",
+    "target": 62,
+    "seconds": 0.5206755000399426,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 9,
+    "answer": "We are given a **3×9 grid** filled with numbers **1",
+    "target": 81,
+    "seconds": 0.5976763999788091,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 10,
+    "answer": "We are given a **piecewise linear function** defined as:\n\n$$",
+    "target": 259,
+    "seconds": 0.637369200005196,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 11,
+    "answer": "We are given a set of points in 3D space that lie on",
+    "target": 510,
+    "seconds": 0.5421095999190584,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 12,
+    "answer": "We are given a problem involving **expected number of regions** formed by **",
+    "target": 204,
+    "seconds": 0.5269682999933138,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 13,
+    "answer": "We are given a convex pentagon $ABCDE$, with side lengths:\n\n-",
+    "target": 60,
+    "seconds": 0.5287704999791458,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 14,
+    "answer": "We are given that:\n\n- $ a, b, c \\leq",
+    "target": 735,
+    "seconds": 0.5216316999867558,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 15,
+    "answer": "We are given six collinear points $ A, B, C, D",
+    "target": 468,
+    "seconds": 0.5185783000197262,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 16,
+    "answer": "We are given:\n\n$$\nn + 2 \\mid 3(n",
+    "target": 49,
+    "seconds": 0.521015299949795,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 17,
+    "answer": "We are given a $2\\times 2$ grid of unit squares",
+    "target": 82,
+    "seconds": 0.5814316000323743,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 18,
+    "answer": "We are given the product:\n\n$$\n\\prod_{k=4}",
+    "target": 106,
+    "seconds": 0.5700446999398991,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 19,
+    "answer": "We are given triangle $ \\triangle ABC $ with angles:\n\n- $ \\",
+    "target": 336,
+    "seconds": 0.6616766999941319,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 20,
+    "answer": "We are given two circles:\n\n- Circle $\\omega_1$ has radius",
+    "target": 293,
+    "seconds": 0.7394248000346124,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 21,
+    "answer": "We are given that:\n\n- $ A $ is the set of **positive",
+    "target": 237,
+    "seconds": 0.6285073000472039,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 22,
+    "answer": "We are asked to find how many integers $ N $ in the range $",
+    "target": 610,
+    "seconds": 0.5979158999398351,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 23,
+    "answer": "We are given:\n\n$$\nf(x) = \\sin\\left(",
+    "target": 149,
+    "seconds": 0.6065989000489935,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 24,
+    "answer": "We are given a problem involving **16 chairs arranged in a row**,",
+    "target": 907,
+    "seconds": 0.5250348999397829,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 25,
+    "answer": "We are given a regular **24-gon**, and we want to",
+    "target": 113,
+    "seconds": 0.5409618000267074,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 26,
+    "answer": "We are given an **11-sided non-convex simple polygon**",
+    "target": 19,
+    "seconds": 0.6300647999159992,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 27,
+    "answer": "We are given a recursive sequence defined as:\n\n$$\nx_1 =",
+    "target": 248,
+    "seconds": 0.5743446999695152,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 28,
+    "answer": "We are given a right triangle $\\triangle ABC$, with $\\angle A =",
+    "target": 104,
+    "seconds": 0.5788610000163317,
+    "correct": false
+  },
+  {
+    "label": "выбранная",
+    "instruction": "Solve the problem and provide the answer in the correct format.",
+    "index": 29,
+    "answer": "We are given a function:\n\n$$\nf(x) = \\frac{(",
+    "target": 240,
+    "seconds": 0.5579848999623209,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 0,
+    "answer": "We are given that:\n\n- $ 17_b $ and $",
+    "target": 70,
+    "seconds": 0.5901248999871314,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 1,
+    "answer": "We are given a triangle $ \\triangle ABC $, with points on sides",
+    "target": 588,
+    "seconds": 0.745007099932991,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 2,
+    "answer": "We are given:\n\n- There are **9** players.\n- Each player",
+    "target": 16,
+    "seconds": 0.6131123000523075,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 3,
+    "answer": "We are given the equation:\n\n$$\n12x^2 - xy",
+    "target": 117,
+    "seconds": 0.6001033999491483,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 4,
+    "answer": "We are given:\n\n- There are $8! = 403",
+    "target": 279,
+    "seconds": 0.5739883999340236,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 5,
+    "answer": "We are given:\n\n- An **isosceles trapezoid**",
+    "target": 504,
+    "seconds": 0.5836727999849245,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 6,
+    "answer": "We are given twelve letters:  \n$$ A, B, C, D",
+    "target": 821,
+    "seconds": 0.6303505999967456,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 7,
+    "answer": "We are given a system of equations involving complex numbers:\n\n$$\n\\begin",
+    "target": 77,
+    "seconds": 0.6440123000647873,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 8,
+    "answer": "We are given the parabola:\n\n$$\ny = x^2",
+    "target": 62,
+    "seconds": 0.6175529999891296,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 9,
+    "answer": "We are given a **3×9 grid** filled with numbers **1",
+    "target": 81,
+    "seconds": 0.6355421000625938,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 10,
+    "answer": "We are given a **piecewise linear function** with period 4:",
+    "target": 259,
+    "seconds": 0.7128463999833912,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 11,
+    "answer": "We are given a geometric problem involving inequalities in three dimensions, constrained on the",
+    "target": 510,
+    "seconds": 0.6055759999435395,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 12,
+    "answer": "We are given a problem involving **expected number of regions** formed by **",
+    "target": 204,
+    "seconds": 0.6492912999819964,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 13,
+    "answer": "We are given a convex pentagon $ABCDE$, with side lengths:\n\n-",
+    "target": 60,
+    "seconds": 0.5932675999356434,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 14,
+    "answer": "We are given that:\n\n- $ a, b, c \\leq",
+    "target": 735,
+    "seconds": 0.6031773000722751,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 15,
+    "answer": "We are given six collinear points $ A, B, C, D",
+    "target": 468,
+    "seconds": 0.6222795000066981,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 16,
+    "answer": "We are given:\n\n$$\nn + 2 \\mid 3(n",
+    "target": 49,
+    "seconds": 0.5846630000742152,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 17,
+    "answer": "We are given a $2\\times 2$ grid of unit squares",
+    "target": 82,
+    "seconds": 0.6963866000296548,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 18,
+    "answer": "We are given the product:\n\n$$\n\\prod_{k=4}",
+    "target": 106,
+    "seconds": 0.6623610999668017,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 19,
+    "answer": "We are given triangle $ \\triangle ABC $ with angles:\n\n- $ \\",
+    "target": 336,
+    "seconds": 0.7305115000344813,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 20,
+    "answer": "We are given two circles:\n\n- $\\omega_1$ has radius $",
+    "target": 293,
+    "seconds": 0.799462299910374,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 21,
+    "answer": "We are given:\n\n- Let $ A $ be the set of **positive",
+    "target": 237,
+    "seconds": 0.5708526000380516,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 22,
+    "answer": "We are asked to find how many integers $ N $ in the range $",
+    "target": 610,
+    "seconds": 0.6379151999717578,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 23,
+    "answer": "We are given:\n\n$$\nf(x) = \\sin\\left(",
+    "target": 149,
+    "seconds": 0.5685870000161231,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 24,
+    "answer": "We are given a problem involving **16 chairs in a row**, and",
+    "target": 907,
+    "seconds": 0.5841121999546885,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 25,
+    "answer": "We are given a regular **24-gon**, and we want to",
+    "target": 113,
+    "seconds": 0.5920907999388874,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 26,
+    "answer": "We are given an 11-sided **non-convex simple polygon",
+    "target": 19,
+    "seconds": 0.6208848999813199,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 27,
+    "answer": "We are given a recursive sequence defined as:\n\n$$\nx_1 =",
+    "target": 248,
+    "seconds": 0.6092309000669047,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 28,
+    "answer": "We are given a right triangle $ \\triangle ABC $ with $ \\angle",
+    "target": 104,
+    "seconds": 0.5574534001061693,
+    "correct": false
+  },
+  {
+    "label": "проверка",
+    "instruction": "Solve the mathematical problem. Carefully check units and integer constraints. Return only the final integer between 0 and 999.",
+    "index": 29,
+    "answer": "We are given a function:\n\n$$\nf(x) = \\frac{(",
+    "target": 240,
+    "seconds": 0.5964921000413597,
+    "correct": false
+  }
+]

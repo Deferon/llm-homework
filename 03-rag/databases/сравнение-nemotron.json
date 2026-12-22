@@ -1,0 +1,257 @@
+[
+  {
+    "id": 0,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.416,
+    "length": 3,
+    "answer": "Ира",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 39,
+      "completion_tokens": 3,
+      "total_tokens": 42,
+      "cost": 0
+    }
+  },
+  {
+    "id": 1,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.589,
+    "length": 46,
+    "answer": "```python\ndef square(x):\n    return x ** 2\n```",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 33,
+      "completion_tokens": 16,
+      "total_tokens": 49,
+      "cost": 0
+    }
+  },
+  {
+    "id": 2,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 2.463,
+    "length": 473,
+    "answer": "Да, такой результат возможен.\n\n*   **Распределение задержек:** Среднее арифметическое (100 мс) сильно зависит от большого количества быстрых запросов, в то время как p95 (800 мс) отражает «хвост» распределения, где находятся медленные outliers.\n*   **Влияние outliers:** Небольшое количество тяжелых запросов (например, 5% запросов занимают 800 мс) могут существенно повысить p95, но при этом не сильно влиять на общее среднее значение, если остальной трафик очень быстрый.",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 57,
+      "completion_tokens": 149,
+      "total_tokens": 206,
+      "cost": 0
+    }
+  },
+  {
+    "id": 3,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.65,
+    "length": 50,
+    "answer": "Максимальная оценка в баллах контрольной работы 40",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 447,
+      "completion_tokens": 16,
+      "total_tokens": 463,
+      "cost": 0
+    }
+  },
+  {
+    "id": 4,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.844,
+    "length": 27,
+    "answer": "Контрольный цвет — красный.",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 2454,
+      "completion_tokens": 10,
+      "total_tokens": 2464,
+      "cost": 0
+    }
+  },
+  {
+    "id": 5,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.782,
+    "length": 2,
+    "answer": "13",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 6,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.441,
+    "length": 2,
+    "answer": "14",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 7,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.447,
+    "length": 2,
+    "answer": "15",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 8,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.94,
+    "length": 2,
+    "answer": "16",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 9,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.41,
+    "length": 2,
+    "answer": "17",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 10,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.498,
+    "length": 2,
+    "answer": "18",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 11,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 1.122,
+    "length": 2,
+    "answer": "19",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 12,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.766,
+    "length": 2,
+    "answer": "20",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 13,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 1.187,
+    "length": 2,
+    "answer": "21",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  },
+  {
+    "id": 14,
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "service": "OpenRouter",
+    "seconds": 0.466,
+    "length": 2,
+    "answer": "22",
+    "stop": "stop",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "provider": "Nvidia",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 3,
+      "total_tokens": 31,
+      "cost": 0
+    }
+  }
+]

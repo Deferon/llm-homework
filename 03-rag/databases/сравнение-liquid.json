@@ -1,0 +1,307 @@
+[
+  {
+    "id": 0,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 2.671,
+    "length": 23,
+    "answer": "Самая низкая — **Ира**.",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 35,
+      "completion_tokens": 685,
+      "total_tokens": 720,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 1,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 4.004,
+    "length": 183,
+    "answer": "```python\ndef square(x):\n    \"\"\"\n    Return the square of x.\n\n    Parameters:\n    - x: number (int, float, etc.)\n\n    Returns:\n        x squared (x ** 2)\n    \"\"\"\n    return x ** 2\n```",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 28,
+      "completion_tokens": 253,
+      "total_tokens": 281,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 2,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 3.433,
+    "length": 410,
+    "answer": "- **Резкий разброс и хвост:** большинство запросов отвечают за ~100 мс, но небольшая доля (≈5–10 %) сталкивается с перегрузками, ретраями или задержками сети и занимает до 800 мс, создавая высокий p95.  \n- **Медианный/средний эффект:** среднее значение (mean) определяется большим числом «быстрых» ответов, поэтому оно остаётся близким к 100 мс, в то время как p95 фиксирует эти редкие, очень медленные случаи.",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 50,
+      "completion_tokens": 1090,
+      "total_tokens": 1140,
+      "cost": 0
+    },
+    "prior": [
+      400,
+      429
+    ]
+  },
+  {
+    "id": 3,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 6.503,
+    "length": 122,
+    "answer": "Правило: **Текущая аттестация лекций (семестр, учебная неделя) имеет максимальную оценку контрольной работы — 40 баллов.**",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 415,
+      "completion_tokens": 1923,
+      "total_tokens": 2338,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 4,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 2.266,
+    "length": 65,
+    "answer": "В самом начале указан **красный** — контрольный цвет был красным.",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 2449,
+      "completion_tokens": 399,
+      "total_tokens": 2848,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 5,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 0.742,
+    "length": 2,
+    "answer": "13",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 88,
+      "total_tokens": 110,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 6,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 1.02,
+    "length": 2,
+    "answer": "14",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 87,
+      "total_tokens": 109,
+      "cost": 0
+    },
+    "prior": [
+      400,
+      429
+    ]
+  },
+  {
+    "id": 7,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 1.88,
+    "length": 2,
+    "answer": "15",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 109,
+      "total_tokens": 131,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 8,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 1.108,
+    "length": 2,
+    "answer": "16",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 123,
+      "total_tokens": 145,
+      "cost": 0
+    },
+    "prior": [
+      400,
+      429
+    ]
+  },
+  {
+    "id": 9,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 2.364,
+    "length": 2,
+    "answer": "17",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 116,
+      "total_tokens": 138,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 10,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 0.713,
+    "length": 2,
+    "answer": "18",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 101,
+      "total_tokens": 123,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 11,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 0.815,
+    "length": 2,
+    "answer": "19",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 127,
+      "total_tokens": 149,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 12,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 1.174,
+    "length": 2,
+    "answer": "20",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 144,
+      "total_tokens": 166,
+      "cost": 0
+    },
+    "prior": [
+      400,
+      429,
+      429
+    ]
+  },
+  {
+    "id": 13,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 1.764,
+    "length": 2,
+    "answer": "21",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 117,
+      "total_tokens": 139,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  },
+  {
+    "id": 14,
+    "model": "liquid/lfm-3-1.7b:free",
+    "service": "OpenRouter",
+    "seconds": 0.985,
+    "length": 2,
+    "answer": "22",
+    "stop": "stop",
+    "actual_model": "liquid/lfm-3-1.7b:free",
+    "provider": "Liquid",
+    "tokens": {
+      "prompt_tokens": 22,
+      "completion_tokens": 111,
+      "total_tokens": 133,
+      "cost": 0
+    },
+    "prior": [
+      400
+    ]
+  }
+]

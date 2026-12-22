@@ -1,0 +1,66 @@
+{
+  "$defs": {
+    "Product": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "name",
+        "count"
+      ],
+      "title": "Product",
+      "type": "object"
+    },
+    "Ticket": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "item": {
+          "$ref": "#/$defs/Product"
+        }
+      },
+      "required": [
+        "category",
+        "item"
+      ],
+      "title": "Ticket",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "ticket": {
+      "$ref": "#/$defs/Ticket"
+    },
+    "priority": {
+      "enum": [
+        "normal",
+        "urgent"
+      ],
+      "title": "Priority",
+      "type": "string"
+    }
+  },
+  "required": [
+    "ticket",
+    "priority"
+  ],
+  "title": "Extended",
+  "type": "object"
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Узнать погоду в городе по Open-Meteo. Предпочтительно название латиницей.",
+    "args": {
+      "city": {
+        "title": "City",
+        "type": "string"
+      }
+    },
+    "example": "Paris, 2026-12-17T18:45 UTC. Температура 10.4 °C"
+  },
+  {
+    "name": "web_search",
+    "description": "Найти заголовки статей по теме в русской Википедии.",
+    "args": {
+      "query": {
+        "title": "Query",
+        "type": "string"
+      }
+    },
+    "example": "Москва, Москва-Сити, Москва (вагон метро)"
+  }
+]

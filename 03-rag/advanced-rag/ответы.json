@@ -1,0 +1,3264 @@
+[
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 0,
+    "order": [
+      0,
+      1,
+      7,
+      2
+    ],
+    "ms": 60.361,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1531,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 1,
+    "order": [
+      1,
+      6,
+      0,
+      3
+    ],
+    "ms": 34.214,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.4755,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 2,
+    "order": [
+      2,
+      0,
+      3,
+      9,
+      8
+    ],
+    "ms": 32.615,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "19:00",
+    "seconds": 0.176,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 10,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 3,
+    "order": [
+      3,
+      6,
+      2,
+      1,
+      5,
+      0
+    ],
+    "ms": 34.441,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный читальный зал закрывается в 20:30.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "20:30",
+    "seconds": 0.4957,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 10,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 4,
+    "order": [
+      4,
+      5,
+      8,
+      2
+    ],
+    "ms": 31.992,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1233,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 5,
+    "order": [
+      5,
+      4,
+      1,
+      2,
+      9,
+      8
+    ],
+    "ms": 32.74,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Печать на Севере стоит 6 рублей за страницу.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "6",
+    "seconds": 0.4482,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 6,
+      "total_tokens": 97,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 6,
+    "order": [
+      1,
+      6,
+      3,
+      5,
+      0
+    ],
+    "ms": 33.784,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1354,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 7,
+    "order": [
+      7,
+      2,
+      3,
+      0
+    ],
+    "ms": 28.723,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды",
+    "seconds": 0.5292,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 8,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 8,
+    "order": [
+      9,
+      2,
+      8,
+      0
+    ],
+    "ms": 30.841,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В северном филиале лекции проводят в аудитории A35.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1341,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 102,
+      "completion_tokens": 7,
+      "total_tokens": 109,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-3",
+    "id": 9,
+    "order": [
+      1,
+      9,
+      3,
+      5,
+      8
+    ],
+    "ms": 27.297,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.5643,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 84,
+      "completion_tokens": 7,
+      "total_tokens": 91,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 0,
+    "order": [
+      1,
+      0,
+      2,
+      7
+    ],
+    "ms": 35.672,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.1255,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 88,
+      "completion_tokens": 7,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 1,
+    "order": [
+      6,
+      1,
+      3,
+      0
+    ],
+    "ms": 34.109,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный филиал закрыт по пятницам.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4757,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 2,
+    "order": [
+      2,
+      9,
+      8,
+      0,
+      3
+    ],
+    "ms": 32.573,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "19:00",
+    "seconds": 0.1762,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 10,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 3,
+    "order": [
+      1,
+      5,
+      0,
+      3,
+      6,
+      2
+    ],
+    "ms": 34.437,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4496,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 85,
+      "completion_tokens": 7,
+      "total_tokens": 92,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 4,
+    "order": [
+      5,
+      4,
+      2,
+      8
+    ],
+    "ms": 31.982,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Печать на Севере стоит 6 рублей за страницу.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1426,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 7,
+      "total_tokens": 97,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 5,
+    "order": [
+      2,
+      9,
+      8,
+      5,
+      4,
+      1
+    ],
+    "ms": 32.77,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4664,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 96,
+      "completion_tokens": 7,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 6,
+    "order": [
+      1,
+      5,
+      0,
+      6,
+      3
+    ],
+    "ms": 33.763,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1381,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 7,
+    "order": [
+      7,
+      2,
+      0,
+      3
+    ],
+    "ms": 28.712,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды",
+    "seconds": 0.4762,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 8,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 8,
+    "order": [
+      2,
+      9,
+      0,
+      8
+    ],
+    "ms": 30.833,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1342,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 97,
+      "completion_tokens": 7,
+      "total_tokens": 104,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.3-3",
+    "id": 9,
+    "order": [
+      1,
+      5,
+      8,
+      9,
+      3
+    ],
+    "ms": 27.29,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4652,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 84,
+      "completion_tokens": 7,
+      "total_tokens": 91,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 0,
+    "order": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      3
+    ],
+    "ms": 35.672,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1342,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 1,
+    "order": [
+      1,
+      6,
+      9,
+      3,
+      0,
+      2
+    ],
+    "ms": 34.127,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.4457,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 2,
+    "order": [
+      2,
+      3,
+      7,
+      0,
+      1,
+      9,
+      8
+    ],
+    "ms": 32.576,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "19:00",
+    "seconds": 0.1787,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 10,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 3,
+    "order": [
+      3,
+      1,
+      2,
+      6,
+      7,
+      5,
+      0
+    ],
+    "ms": 34.425,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный читальный зал закрывается в 20:30.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "20:30",
+    "seconds": 0.5712,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 10,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 4,
+    "order": [
+      4,
+      5,
+      8,
+      2,
+      0,
+      9
+    ],
+    "ms": 31.986,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1251,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 5,
+    "order": [
+      9,
+      5,
+      4,
+      1,
+      6,
+      2,
+      8,
+      3,
+      7
+    ],
+    "ms": 32.733,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В северном филиале лекции проводят в аудитории A35.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4898,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 101,
+      "completion_tokens": 7,
+      "total_tokens": 108,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 6,
+    "order": [
+      1,
+      5,
+      3,
+      7,
+      6,
+      0
+    ],
+    "ms": 33.757,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1377,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 7,
+    "order": [
+      7,
+      2,
+      0,
+      8,
+      3,
+      9
+    ],
+    "ms": 28.712,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды",
+    "seconds": 0.6074,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 8,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 8,
+    "order": [
+      8,
+      9,
+      2,
+      3,
+      7,
+      0
+    ],
+    "ms": 30.839,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "B17",
+    "seconds": 0.1438,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 95,
+      "completion_tokens": 8,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "multilingual-e5-base-0.7-5",
+    "id": 9,
+    "order": [
+      1,
+      5,
+      3,
+      8,
+      9,
+      0
+    ],
+    "ms": 27.293,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.63,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 84,
+      "completion_tokens": 7,
+      "total_tokens": 91,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 0,
+    "order": [
+      0,
+      7,
+      8,
+      1,
+      2
+    ],
+    "ms": 8.92,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1249,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 1,
+    "order": [
+      1,
+      0,
+      7,
+      6,
+      3
+    ],
+    "ms": 9.703,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.4321,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 2,
+    "order": [
+      8,
+      0,
+      7,
+      2,
+      9
+    ],
+    "ms": 7.704,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1418,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 88,
+      "completion_tokens": 7,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 3,
+    "order": [
+      6,
+      7,
+      2,
+      1,
+      5,
+      0
+    ],
+    "ms": 8.363,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный филиал закрыт по пятницам.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "пятницы",
+    "seconds": 0.5151,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 86,
+      "completion_tokens": 8,
+      "total_tokens": 94,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 4,
+    "order": [
+      4,
+      7,
+      0,
+      5,
+      2
+    ],
+    "ms": 10.189,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1026,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 5,
+    "order": [
+      7,
+      4,
+      0,
+      2,
+      9,
+      8
+    ],
+    "ms": 10.057,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4494,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 100,
+      "completion_tokens": 7,
+      "total_tokens": 107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 6,
+    "order": [
+      1,
+      8,
+      7,
+      5,
+      0
+    ],
+    "ms": 9.552,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1328,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 7,
+    "order": [
+      7,
+      0,
+      8,
+      2
+    ],
+    "ms": 8.917,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды.",
+    "seconds": 0.46,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 9,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 8,
+    "order": [
+      0,
+      8,
+      7,
+      2,
+      9
+    ],
+    "ms": 9.524,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1358,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 97,
+      "completion_tokens": 7,
+      "total_tokens": 104,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-3",
+    "id": 9,
+    "order": [
+      8,
+      5,
+      6,
+      1
+    ],
+    "ms": 7.874,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4336,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 88,
+      "completion_tokens": 7,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 0,
+    "order": [
+      0,
+      1,
+      2,
+      7,
+      8
+    ],
+    "ms": 8.754,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1341,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 1,
+    "order": [
+      1,
+      6,
+      3,
+      0,
+      7
+    ],
+    "ms": 9.733,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.4853,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 2,
+    "order": [
+      8,
+      2,
+      9,
+      0,
+      7
+    ],
+    "ms": 7.697,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1386,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 88,
+      "completion_tokens": 7,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 3,
+    "order": [
+      1,
+      5,
+      0,
+      6,
+      7,
+      2
+    ],
+    "ms": 8.354,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4623,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 85,
+      "completion_tokens": 7,
+      "total_tokens": 92,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 4,
+    "order": [
+      4,
+      5,
+      2,
+      7,
+      0
+    ],
+    "ms": 10.179,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1015,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 5,
+    "order": [
+      2,
+      9,
+      8,
+      7,
+      4,
+      0
+    ],
+    "ms": 10.009,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.4576,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 96,
+      "completion_tokens": 7,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 6,
+    "order": [
+      1,
+      5,
+      0,
+      8,
+      7
+    ],
+    "ms": 9.495,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1378,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 7,
+    "order": [
+      7,
+      0,
+      2,
+      8
+    ],
+    "ms": 8.865,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды",
+    "seconds": 0.4757,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 8,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 8,
+    "order": [
+      0,
+      2,
+      9,
+      8,
+      7
+    ],
+    "ms": 9.387,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1321,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 97,
+      "completion_tokens": 7,
+      "total_tokens": 104,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.3-3",
+    "id": 9,
+    "order": [
+      5,
+      8,
+      1,
+      6
+    ],
+    "ms": 7.795,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Печать на Севере стоит 6 рублей за страницу.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1348,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 85,
+      "completion_tokens": 7,
+      "total_tokens": 92,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 0,
+    "order": [
+      0,
+      4,
+      7,
+      8,
+      6,
+      1,
+      2,
+      3
+    ],
+    "ms": 8.637,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.135,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 1,
+    "order": [
+      1,
+      6,
+      0,
+      7,
+      8,
+      3,
+      2,
+      9
+    ],
+    "ms": 9.633,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.1307,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 2,
+    "order": [
+      7,
+      8,
+      2,
+      0,
+      4,
+      9,
+      3
+    ],
+    "ms": 7.699,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1328,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 3,
+    "order": [
+      2,
+      5,
+      3,
+      6,
+      7,
+      1,
+      0
+    ],
+    "ms": 8.359,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1321,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 7,
+      "total_tokens": 98,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 4,
+    "order": [
+      4,
+      5,
+      8,
+      7,
+      0,
+      2,
+      9
+    ],
+    "ms": 10.185,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1002,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 5,
+    "order": [
+      7,
+      8,
+      4,
+      0,
+      5,
+      2,
+      9,
+      3
+    ],
+    "ms": 10.058,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1336,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 100,
+      "completion_tokens": 7,
+      "total_tokens": 107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 6,
+    "order": [
+      1,
+      7,
+      0,
+      8,
+      6,
+      5,
+      3
+    ],
+    "ms": 9.554,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1334,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 7,
+    "order": [
+      7,
+      0,
+      8,
+      4,
+      6,
+      2,
+      9
+    ],
+    "ms": 8.924,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды.",
+    "seconds": 0.1526,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 9,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 8,
+    "order": [
+      8,
+      0,
+      2,
+      7,
+      4,
+      9,
+      3
+    ],
+    "ms": 9.471,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "B17",
+    "seconds": 0.1391,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 95,
+      "completion_tokens": 8,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "all-MiniLM-L6-v2-0.7-5",
+    "id": 9,
+    "order": [
+      8,
+      5,
+      0,
+      6,
+      7,
+      1,
+      3
+    ],
+    "ms": 7.851,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1228,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 88,
+      "completion_tokens": 7,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 0,
+    "order": [
+      7,
+      0,
+      1,
+      3,
+      2,
+      4
+    ],
+    "ms": 140.793,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1322,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 98,
+      "completion_tokens": 7,
+      "total_tokens": 105,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 1,
+    "order": [
+      0,
+      1,
+      9,
+      2,
+      3,
+      6
+    ],
+    "ms": 83.079,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1348,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 99,
+      "completion_tokens": 7,
+      "total_tokens": 106,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 2,
+    "order": [
+      0,
+      7,
+      8,
+      1,
+      2,
+      9,
+      3
+    ],
+    "ms": 95.167,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1309,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 7,
+      "total_tokens": 97,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 3,
+    "order": [
+      7,
+      3,
+      2,
+      1,
+      5,
+      6,
+      0
+    ],
+    "ms": 80.494,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1326,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 95,
+      "completion_tokens": 7,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 4,
+    "order": [
+      5,
+      4,
+      2,
+      0,
+      9,
+      8
+    ],
+    "ms": 73.372,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Печать на Севере стоит 6 рублей за страницу.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1323,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 7,
+      "total_tokens": 97,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 5,
+    "order": [
+      7,
+      4,
+      2,
+      5,
+      8,
+      1,
+      9,
+      3,
+      6
+    ],
+    "ms": 102.562,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1311,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 100,
+      "completion_tokens": 7,
+      "total_tokens": 107,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 6,
+    "order": [
+      1,
+      7,
+      3,
+      0,
+      5,
+      6
+    ],
+    "ms": 79.687,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1189,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 83,
+      "completion_tokens": 7,
+      "total_tokens": 90,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 7,
+    "order": [
+      7,
+      0,
+      2,
+      8,
+      3,
+      9
+    ],
+    "ms": 70.082,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды.",
+    "seconds": 0.1665,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 9,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 8,
+    "order": [
+      7,
+      2,
+      0,
+      9,
+      8,
+      3
+    ],
+    "ms": 73.989,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1255,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 101,
+      "completion_tokens": 7,
+      "total_tokens": 108,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "MiniLM-cross",
+    "id": 9,
+    "order": [
+      1,
+      9,
+      0,
+      3,
+      5,
+      8
+    ],
+    "ms": 68.142,
+    "hit": false,
+    "correct": false,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "НЕТ",
+    "seconds": 0.1344,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 84,
+      "completion_tokens": 7,
+      "total_tokens": 91,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 0,
+    "order": [
+      0,
+      1,
+      4,
+      7,
+      2,
+      3
+    ],
+    "ms": 2331.498,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Абонемент в центре позволяет брать книги на 21 день.\nВопрос — Сколько дней можно держать у себя издание из центра? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "21",
+    "seconds": 0.1339,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 94,
+      "completion_tokens": 7,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 1,
+    "order": [
+      1,
+      0,
+      6,
+      3,
+      9,
+      2
+    ],
+    "ms": 469.436,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — На Севере срок выдачи книг составляет 14 дней.\nВопрос — Когда пора возвращать книгу в северный филиал, через сколько дней? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "14",
+    "seconds": 0.1367,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 7,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 2,
+    "order": [
+      2,
+      0,
+      3,
+      7,
+      8,
+      9,
+      1
+    ],
+    "ms": 485.757,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре читальный зал закрывается в 19:00.\nВопрос — До которого часа я могу читать в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "19:00",
+    "seconds": 0.1646,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 90,
+      "completion_tokens": 10,
+      "total_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 3,
+    "order": [
+      3,
+      6,
+      2,
+      1,
+      7,
+      5,
+      0
+    ],
+    "ms": 453.593,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный читальный зал закрывается в 20:30.\nВопрос — Время закрытия зала на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "20:30",
+    "seconds": 0.1741,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 10,
+      "total_tokens": 101,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 4,
+    "order": [
+      4,
+      5,
+      0,
+      8,
+      2,
+      9
+    ],
+    "ms": 459.97,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре печать стоит 8 рублей за лист.\nВопрос — Сколько рублей берут за одну страницу печати в центре? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "8",
+    "seconds": 0.1089,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 89,
+      "completion_tokens": 6,
+      "total_tokens": 95,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 5,
+    "order": [
+      5,
+      4,
+      1,
+      3,
+      6,
+      2,
+      7,
+      9,
+      8
+    ],
+    "ms": 590.684,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Печать на Севере стоит 6 рублей за страницу.\nВопрос — Цена распечатки листа в северной библиотеке? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "6",
+    "seconds": 0.1204,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 91,
+      "completion_tokens": 6,
+      "total_tokens": 97,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 6,
+    "order": [
+      6,
+      1,
+      3,
+      7,
+      5,
+      0
+    ],
+    "ms": 383.135,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — Северный филиал закрыт по пятницам.\nВопрос — Какой день недели на Севере выходной? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Пятница",
+    "seconds": 0.1413,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 84,
+      "completion_tokens": 8,
+      "total_tokens": 92,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 7,
+    "order": [
+      7,
+      2,
+      0,
+      3,
+      8,
+      9
+    ],
+    "ms": 396.669,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре санитарный день по средам, библиотека закрыта.\nВопрос — Когда в центре санитарный день? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "Среды.",
+    "seconds": 0.1532,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 93,
+      "completion_tokens": 9,
+      "total_tokens": 102,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 8,
+    "order": [
+      8,
+      9,
+      2,
+      3,
+      0,
+      7
+    ],
+    "ms": 434.641,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В центре код аудитории для семинаров B17.\nВопрос — В какую аудиторию в центре идти на семинар? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "B17",
+    "seconds": 0.1459,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 95,
+      "completion_tokens": 8,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  },
+  {
+    "config": "bge-reranker-v2-m3",
+    "id": 9,
+    "order": [
+      9,
+      8,
+      3,
+      1,
+      5,
+      0
+    ],
+    "ms": 404.899,
+    "hit": true,
+    "correct": true,
+    "request": {
+      "model": "ibym-agent",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Ответь только по фрагменту одним словом, числом или временем. Если сведений нет, напиши НЕТ."
+        },
+        {
+          "role": "user",
+          "content": "Фрагмент — В северном филиале лекции проводят в аудитории A35.\nВопрос — Номер комнаты для лекций на Севере? /no_think"
+        }
+      ],
+      "temperature": 0,
+      "max_tokens": 25
+    },
+    "answer": "A35",
+    "seconds": 0.1437,
+    "stop": "stop",
+    "tokens": {
+      "prompt_tokens": 95,
+      "completion_tokens": 8,
+      "total_tokens": 103,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1
+      }
+    }
+  }
+]

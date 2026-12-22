@@ -1,0 +1,477 @@
+{
+  "started": "2026-12-22T16:56:09+00:00",
+  "system": "Оформи заявку. A — доставка, B — возврат, C — остальное. Возьми последний заказ. При пропуске количества ставь 0, неизвестный товар обозначь ?.",
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "order",
+      "strict": true,
+      "schema": {
+        "$defs": {
+          "Product": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "title": "Name",
+                "type": "string"
+              },
+              "count": {
+                "title": "Count",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "name",
+              "count"
+            ],
+            "title": "Product",
+            "type": "object"
+          },
+          "Ticket": {
+            "additionalProperties": false,
+            "properties": {
+              "category": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "title": "Category",
+                "type": "string"
+              },
+              "item": {
+                "$ref": "#/$defs/Product"
+              }
+            },
+            "required": [
+              "category",
+              "item"
+            ],
+            "title": "Ticket",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "ticket": {
+            "$ref": "#/$defs/Ticket"
+          }
+        },
+        "required": [
+          "ticket"
+        ],
+        "title": "Record",
+        "type": "object"
+      }
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 1024,
+  "trials": [
+    {
+      "model": "GigaChat",
+      "repeat": 1,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 4.546,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.461,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "text",
+          "seconds": 1.673,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "GigaChat",
+      "repeat": 1,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 0.817,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.538,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "text",
+          "seconds": 2.2,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "GigaChat",
+      "repeat": 2,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.539,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.338,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "text",
+          "seconds": 1.51,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "GigaChat",
+      "repeat": 2,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.766,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.911,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        },
+        {
+          "mode": "text",
+          "seconds": 5.235,
+          "status": 404,
+          "error": "API",
+          "message": "No such model",
+          "code": null
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "GigaChat-2-Pro",
+      "repeat": 1,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 3.272,
+          "status": 200,
+          "model": "GigaChat-2-Pro:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 54,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампы",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2-Pro",
+      "repeat": 1,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.764,
+          "status": 200,
+          "model": "GigaChat-2-Pro:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 55,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "книги",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2-Pro",
+      "repeat": 2,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 2.754,
+          "status": 200,
+          "model": "GigaChat-2-Pro:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 55,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампы",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2-Pro",
+      "repeat": 2,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 2.206,
+          "status": 200,
+          "model": "GigaChat-2-Pro:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 55,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "книги",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2",
+      "repeat": 1,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.901,
+          "status": 200,
+          "model": "GigaChat-2:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 55,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампы",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2",
+      "repeat": 1,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 2.094,
+          "status": 200,
+          "model": "GigaChat-2:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 53,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "Books",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "GigaChat-2",
+      "repeat": 2,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.674,
+          "status": 200,
+          "model": "GigaChat-2:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 55,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампы",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "GigaChat-2",
+      "repeat": 2,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 2.277,
+          "status": 200,
+          "model": "GigaChat-2:2.0.30.01",
+          "provider": null,
+          "finish": "stop",
+          "cost": null,
+          "completion_tokens": 53,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "Books",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": false
+    }
+  ],
+  "resumed": "2026-12-22T16:57:50+00:00"
+}

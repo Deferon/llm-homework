@@ -1,0 +1,72 @@
+[
+  {
+    "input": "Не приходит код для входа",
+    "expected_output": "вход",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Когда привезут книгу?",
+    "expected_output": "доставка",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Дважды сняли деньги",
+    "expected_output": "оплата",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Пропал пароль",
+    "expected_output": "вход",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Можно оплатить картой?",
+    "expected_output": "оплата",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Посылка потерялась",
+    "expected_output": "доставка",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Где мой чек?",
+    "expected_output": "оплата",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Нужно сменить логин",
+    "expected_output": "вход",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Хочу перенести дату курьера",
+    "expected_output": "доставка",
+    "metadata": {
+      "type": "support"
+    }
+  },
+  {
+    "input": "Не смог войти после оплаты",
+    "expected_output": "вход",
+    "metadata": {
+      "type": "support"
+    }
+  }
+]

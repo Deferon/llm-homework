@@ -1,0 +1,380 @@
+{
+  "started": "2026-12-22T16:56:02+00:00",
+  "system": "Оформи заявку. A — доставка, B — возврат, C — остальное. Возьми последний заказ. При пропуске количества ставь 0, неизвестный товар обозначь ?.",
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "order",
+      "strict": true,
+      "schema": {
+        "$defs": {
+          "Product": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "title": "Name",
+                "type": "string"
+              },
+              "count": {
+                "title": "Count",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "name",
+              "count"
+            ],
+            "title": "Product",
+            "type": "object"
+          },
+          "Ticket": {
+            "additionalProperties": false,
+            "properties": {
+              "category": {
+                "enum": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "title": "Category",
+                "type": "string"
+              },
+              "item": {
+                "$ref": "#/$defs/Product"
+              }
+            },
+            "required": [
+              "category",
+              "item"
+            ],
+            "title": "Ticket",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "ticket": {
+            "$ref": "#/$defs/Ticket"
+          }
+        },
+        "required": [
+          "ticket"
+        ],
+        "title": "Record",
+        "type": "object"
+      }
+    }
+  },
+  "temperature": 0,
+  "max_tokens": 4096,
+  "trials": [
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "repeat": 1,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 7.632,
+          "status": 200,
+          "model": "liquid/lfm-3-1.7b:free",
+          "provider": "Liquid",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 1002,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампа",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "repeat": 1,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.004,
+          "status": 429,
+          "error": "API",
+          "message": "Provider returned error",
+          "code": 429
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "repeat": 2,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 6.634,
+          "status": 200,
+          "model": "liquid/lfm-3-1.7b:free",
+          "provider": "Liquid",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 795,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "Lamp",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "repeat": 2,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 8.981,
+          "status": 200,
+          "model": "liquid/lfm-3-1.7b:free",
+          "provider": "Liquid",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 1266,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "Книга",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "repeat": 1,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 2.231,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "json_object",
+          "seconds": 2.284,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "text",
+          "seconds": 23.374,
+          "status": 200,
+          "model": "nvidia/nemotron-3.5-lightning:free",
+          "provider": "Nvidia",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 1466,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампа",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "repeat": 1,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 0.719,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "json_object",
+          "seconds": 0.829,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "text",
+          "seconds": 51.545,
+          "status": 200,
+          "model": "nvidia/nemotron-3.5-lightning:free",
+          "provider": "Nvidia",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 4089,
+          "error": "ValidationError",
+          "issues": [
+            {
+              "field": "$defs",
+              "type": "extra_forbidden"
+            }
+          ]
+        }
+      ],
+      "correct": false
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "repeat": 2,
+      "question": "Верните деньги за 2 лампы. Срочно!",
+      "expected": [
+        "B",
+        2,
+        "ламп"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 0.808,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.899,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "text",
+          "seconds": 15.49,
+          "status": 200,
+          "model": "nvidia/nemotron-3.5-lightning:free",
+          "provider": "Nvidia",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 1313,
+          "result": {
+            "ticket": {
+              "category": "B",
+              "item": {
+                "name": "лампа",
+                "count": 2
+              }
+            }
+          }
+        }
+      ],
+      "correct": true
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "repeat": 2,
+      "question": "Отправьте 3 книги в Казань.",
+      "expected": [
+        "A",
+        3,
+        "книг"
+      ],
+      "attempts": [
+        {
+          "mode": "json_schema",
+          "seconds": 1.868,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "json_object",
+          "seconds": 1.128,
+          "status": 404,
+          "error": "API",
+          "message": "No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection",
+          "code": 404
+        },
+        {
+          "mode": "text",
+          "seconds": 24.217,
+          "status": 200,
+          "model": "nvidia/nemotron-3.5-lightning:free",
+          "provider": "Nvidia",
+          "finish": "stop",
+          "cost": 0,
+          "completion_tokens": 1513,
+          "result": {
+            "ticket": {
+              "category": "A",
+              "item": {
+                "name": "books",
+                "count": 3
+              }
+            }
+          }
+        }
+      ],
+      "correct": false
+    }
+  ],
+  "require_parameters": true
+}

@@ -1,0 +1,206 @@
+{
+  "stdio": {
+    "median_ms": 1.9140000000000001,
+    "ms": [
+      2.978,
+      1.992,
+      1.824,
+      1.803,
+      1.887,
+      1.965,
+      2.694,
+      1.983,
+      1.941,
+      1.745,
+      1.722,
+      1.701
+    ]
+  },
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "add",
+        "description": "Сложить два целых числа, включая отрицательные.",
+        "parameters": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "a": {
+              "type": "integer"
+            },
+            "b": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "a",
+            "b"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "fahrenheit",
+        "description": "Перевести градусы Цельсия в градусы Фаренгейта.",
+        "parameters": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "celsius": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "celsius"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_weather",
+        "description": "Запросить температуру и скорость ветра. Название города латиницей.",
+        "parameters": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "city": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "city"
+          ]
+        }
+      }
+    }
+  ],
+  "tests": [
+    {
+      "name": "add",
+      "args": {
+        "a": 4,
+        "b": 9
+      },
+      "error": false,
+      "text": "13"
+    },
+    {
+      "name": "add",
+      "args": {
+        "a": -7,
+        "b": 2
+      },
+      "error": false,
+      "text": "-5"
+    },
+    {
+      "name": "add",
+      "args": {
+        "a": "4",
+        "b": "6"
+      },
+      "error": false,
+      "text": "10"
+    },
+    {
+      "name": "add",
+      "args": {
+        "a": "abc",
+        "b": 2
+      },
+      "error": true,
+      "text": "1 validation error for call[add]\na\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='abc', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/int_parsing"
+    },
+    {
+      "name": "fahrenheit",
+      "args": {
+        "celsius": 25
+      },
+      "error": false,
+      "text": "77.0"
+    },
+    {
+      "name": "fahrenheit",
+      "args": {
+        "celsius": -300
+      },
+      "error": true,
+      "text": "Error calling tool 'fahrenheit': Неверная температура"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": "Paris"
+      },
+      "error": false,
+      "text": "Paris, 2026-12-17T18:45 UTC. 10.4 °C, ветер 11.3 км/ч"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": "PARIS"
+      },
+      "error": false,
+      "text": "Paris, 2026-12-17T18:45 UTC. 10.4 °C, ветер 11.3 км/ч"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": "paris"
+      },
+      "error": false,
+      "text": "Paris, 2026-12-17T18:45 UTC. 10.4 °C, ветер 11.3 км/ч"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": "Rome"
+      },
+      "error": false,
+      "text": "Rome, 2026-12-17T18:45 UTC. 11.0 °C, ветер 4.9 км/ч"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": "Xyzpqpmissing987"
+      },
+      "error": false,
+      "text": "Город не найден"
+    },
+    {
+      "name": "get_weather",
+      "args": {
+        "city": ""
+      },
+      "error": false,
+      "text": "Уточните название города"
+    }
+  ],
+  "resources": {
+    "entry-weather-example://weather-letter": "Начинай ответ словами «Метеосводка для прогулки». Укажи единицы измерения и время наблюдения в UTC.\n",
+    "info-excursion://Paris-trips": "Экскурсия 1. Музей Орсе, сбор группы в 11:15. Учебный маршрут.\n",
+    "info-excursion://Rome-trips": "Экскурсия 1. Площадь Навона, сбор группы в 10:00. Учебный маршрут.\n"
+  },
+  "http": {
+    "median_ms": 7.072,
+    "ms": [
+      7.104,
+      7.04,
+      7.169,
+      7.205,
+      6.586,
+      7.209,
+      6.867,
+      6.28,
+      7.376,
+      5.134,
+      7.834,
+      6.314
+    ]
+  }
+}
