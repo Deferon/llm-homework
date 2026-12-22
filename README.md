@@ -4,20 +4,22 @@
 
 **[Зачётный проект «Семестр»](https://github.com/Deferon/semester-agent)** · [Среда экспериментов](ENVIRONMENT.md)
 
-| № | Раздел | Выполненный ноутбук | Отчёт |
-|---|---|---|:---:|
-| 1А | [Работа с LLM](01-llm/) | [Промпты и JSON Schema](01-llm/prompts/solution.ipynb) | [Читать](01-llm/prompts/Отчёт.md) |
-| 1Б | [Работа с LLM](01-llm/) | [Локальные модели](01-llm/local-models/solution.ipynb) | [Читать](01-llm/local-models/Отчёт.md) |
-| 2 | [Мониторинг и оценка агентов](02-monitoring/) | [Мониторинг в Langfuse](02-monitoring/solution.ipynb) | [Читать](02-monitoring/Отчёт.md) |
-| 3А | [Базы данных и RAG](03-rag/) | [Документы и векторные базы](03-rag/databases/solution.ipynb) | [Читать](03-rag/databases/Отчёт.md) |
-| 3Б | [Базы данных и RAG](03-rag/) | [Гибридный поиск и реранжирование](03-rag/advanced-rag/solution.ipynb) | [Читать](03-rag/advanced-rag/Отчёт.md) |
-| 3В | [Базы данных и RAG](03-rag/) | [Оценка RAG в Ragas](03-rag/ragas/solution.ipynb) | [Читать](03-rag/ragas/Отчёт.md) |
-| 4 | [Разработка агентов · практика 5](04-middleware/) | [Agent Middleware](04-middleware/solution.ipynb) | [Читать](04-middleware/Отчёт.md) |
-| 5 | [Разработка агентов · практика 6](05-langgraph/) | [Маршрутизация в LangGraph](05-langgraph/solution.ipynb) | [Читать](05-langgraph/Отчёт.md) |
-| 6 | [Model Context Protocol](06-mcp/) | [Городской помощник](06-mcp/solution.ipynb) | [Читать](06-mcp/Отчёт.md) |
-| 7 | [Подготовка к развёртыванию · часть 1](07-llm-guard/) | [Защита данных и LLM Guard](07-llm-guard/solution.ipynb) | [Читать](07-llm-guard/Отчёт.md) |
-| 8 | [Подготовка к развёртыванию · часть 2](08-giskard/) | [Оценка в Giskard](08-giskard/solution.ipynb) | [Читать](08-giskard/Отчёт.md) |
-| 9 | [Подготовка к развёртыванию · часть 3](09-gepa/) | [Оптимизация промптов с DSPy GEPA](09-gepa/solution.ipynb) | [Читать](09-gepa/Отчёт.md) |
+В столбце «ДЗ» указаны номера разделов репозитория. Буквы А, Б и В обозначают работы в одной карточке Нетологии. Номер практики взят из расписания, а цифра перед названием ноутбука — из имени исходного файла в задании.
+
+| ДЗ | Раздел | Практика курса | Выполненный ноутбук | Отчёт |
+|---|---|---|---|:---:|
+| 1А | [Работа с LLM](01-llm/) | № 1 | [1. Промпты и JSON Schema](01-llm/prompts/solution.ipynb) | [Читать](01-llm/prompts/Отчёт.md) |
+| 1Б | [Работа с LLM](01-llm/) | № 1 | [2. Локальные модели](01-llm/local-models/solution.ipynb) | [Читать](01-llm/local-models/Отчёт.md) |
+| 2 | [Мониторинг и оценка агентов](02-monitoring/) | № 3 | [1. Мониторинг в Langfuse](02-monitoring/solution.ipynb) | [Читать](02-monitoring/Отчёт.md) |
+| 3А | [Базы данных и RAG](03-rag/) | № 2 | [1. Документы и векторные базы](03-rag/databases/solution.ipynb) | [Читать](03-rag/databases/Отчёт.md) |
+| 3Б | [Базы данных и RAG](03-rag/) | № 2 | [2. Гибридный поиск и реранжирование](03-rag/advanced-rag/solution.ipynb) | [Читать](03-rag/advanced-rag/Отчёт.md) |
+| 3В | [Базы данных и RAG](03-rag/) | № 2 | [3. Оценка RAG в Ragas](03-rag/ragas/solution.ipynb) | [Читать](03-rag/ragas/Отчёт.md) |
+| 4 | [Разработка агентов](04-middleware/) | № 5 | [1. Agent Middleware](04-middleware/solution.ipynb) | [Читать](04-middleware/Отчёт.md) |
+| 5 | [Разработка агентов](05-langgraph/) | № 6 · блок 2.5 | [2. Маршрутизация в LangGraph](05-langgraph/solution.ipynb) | [Читать](05-langgraph/Отчёт.md) |
+| 6 | [Model Context Protocol](06-mcp/) | № 6 · блок 2.6 | [Городской помощник](06-mcp/solution.ipynb) | [Читать](06-mcp/Отчёт.md) |
+| 7 | [Подготовка к развёртыванию](07-llm-guard/) | № 7 · часть 1 | [Защита данных и LLM Guard](07-llm-guard/solution.ipynb) | [Читать](07-llm-guard/Отчёт.md) |
+| 8 | [Подготовка к развёртыванию](08-giskard/) | № 7 · часть 2 | [Оценка в Giskard](08-giskard/solution.ipynb) | [Читать](08-giskard/Отчёт.md) |
+| 9 | [Подготовка к развёртыванию](09-gepa/) | № 7 · часть 3 | [Оптимизация промптов с DSPy GEPA](09-gepa/solution.ipynb) | [Читать](09-gepa/Отчёт.md) |
 
 ## Как проверить результаты
 

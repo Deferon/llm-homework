@@ -1,5 +1,7 @@
 # Model Context Protocol
 
+**ДЗ 6** · Model Context Protocol · **Практика № 6 · блок 2.6**
+
 [Выполненный ноутбук](solution.ipynb) · [Отчёт](Отчёт.md) · [Анализ](analysis.py) · [Среда](../ENVIRONMENT.md) · [Все работы](../README.md)
 
 Городской помощник с инструментами и ресурсами FastMCP. Сравнение stdio и HTTP.
