@@ -4,17 +4,20 @@
 
 **[Зачётный проект «Семестр»](https://github.com/Deferon/semester-agent)** · [Среда экспериментов](ENVIRONMENT.md)
 
-| № | Раздел | Выполненные ноутбуки |
-|---|---|---|
-| 1 | [Работа с LLM](01-llm/) | [Промпты и JSON Schema](01-llm/prompts/solution.ipynb) · [Локальные модели](01-llm/local-models/solution.ipynb) |
-| 2 | [Мониторинг и оценка агентов](02-monitoring/) | [Решение](02-monitoring/solution.ipynb) |
-| 3 | [Базы данных и RAG](03-rag/) | [Документы и векторные базы](03-rag/databases/solution.ipynb) · [Гибридный поиск и реранжирование](03-rag/advanced-rag/solution.ipynb) · [Оценка RAG в Ragas](03-rag/ragas/solution.ipynb) |
-| 4 | [Разработка агентов · практика 5](04-middleware/) | [Решение](04-middleware/solution.ipynb) |
-| 5 | [Разработка агентов · практика 6](05-langgraph/) | [Решение](05-langgraph/solution.ipynb) |
-| 6 | [Model Context Protocol](06-mcp/) | [Решение](06-mcp/solution.ipynb) |
-| 7 | [Подготовка к развёртыванию · часть 1](07-llm-guard/) | [Решение](07-llm-guard/solution.ipynb) |
-| 8 | [Подготовка к развёртыванию · часть 2](08-giskard/) | [Решение](08-giskard/solution.ipynb) |
-| 9 | [Подготовка к развёртыванию · часть 3](09-gepa/) | [Решение](09-gepa/solution.ipynb) |
+| № | Раздел | Выполненный ноутбук | Отчёт |
+|---|---|---|:---:|
+| 1А | [Работа с LLM](01-llm/) | [Промпты и JSON Schema](01-llm/prompts/solution.ipynb) | [Читать](01-llm/prompts/Отчёт.md) |
+| 1Б | [Работа с LLM](01-llm/) | [Локальные модели](01-llm/local-models/solution.ipynb) | [Читать](01-llm/local-models/Отчёт.md) |
+| 2 | [Мониторинг и оценка агентов](02-monitoring/) | [Мониторинг в Langfuse](02-monitoring/solution.ipynb) | [Читать](02-monitoring/Отчёт.md) |
+| 3А | [Базы данных и RAG](03-rag/) | [Документы и векторные базы](03-rag/databases/solution.ipynb) | [Читать](03-rag/databases/Отчёт.md) |
+| 3Б | [Базы данных и RAG](03-rag/) | [Гибридный поиск и реранжирование](03-rag/advanced-rag/solution.ipynb) | [Читать](03-rag/advanced-rag/Отчёт.md) |
+| 3В | [Базы данных и RAG](03-rag/) | [Оценка RAG в Ragas](03-rag/ragas/solution.ipynb) | [Читать](03-rag/ragas/Отчёт.md) |
+| 4 | [Разработка агентов · практика 5](04-middleware/) | [Agent Middleware](04-middleware/solution.ipynb) | [Читать](04-middleware/Отчёт.md) |
+| 5 | [Разработка агентов · практика 6](05-langgraph/) | [Маршрутизация в LangGraph](05-langgraph/solution.ipynb) | [Читать](05-langgraph/Отчёт.md) |
+| 6 | [Model Context Protocol](06-mcp/) | [Городской помощник](06-mcp/solution.ipynb) | [Читать](06-mcp/Отчёт.md) |
+| 7 | [Подготовка к развёртыванию · часть 1](07-llm-guard/) | [Защита данных и LLM Guard](07-llm-guard/solution.ipynb) | [Читать](07-llm-guard/Отчёт.md) |
+| 8 | [Подготовка к развёртыванию · часть 2](08-giskard/) | [Оценка в Giskard](08-giskard/solution.ipynb) | [Читать](08-giskard/Отчёт.md) |
+| 9 | [Подготовка к развёртыванию · часть 3](09-gepa/) | [Оптимизация промптов с DSPy GEPA](09-gepa/solution.ipynb) | [Читать](09-gepa/Отчёт.md) |
 
 ## Как проверить результаты
 
